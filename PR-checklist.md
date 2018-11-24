@@ -19,3 +19,4 @@
 - it has an md help page
 - md help page is referenced in the toc
 - help in md is the same as help in the command
+- has only one commit (if not squash)
