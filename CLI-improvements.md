@@ -14,5 +14,6 @@ Improvements:
 - ✅ centralize issuing http requests
 - ✅ see if we could benefit of using gzip
 - ✅ add support for handling throttling
+- ✅ replace custom logging of requests and responses in debug mode with the standard logging provided by the request module (`require('request').debug = true`)
 
 Questions, comments, suggestions? Let's talk @ https://gitter.im/office365-cli/cli
