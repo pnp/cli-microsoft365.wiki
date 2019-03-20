@@ -13,5 +13,6 @@ Improvements:
 - ❌ have users login once in the CLI and reuse the login information for all services, eg. `o365 login` and then use the AAD Multi-Resource Refresh Tokens for connecting to other services. Upside: no need to login separately for each service. Downside: not possible to login to different services using different accounts. Consideration needed: communication with SharePoint complicates things because it requires the user to specify SharePoint URL. So if initially the user would connect to communicate with Microsoft Graph and would then want to use SharePoint commands, they would fail. An option could be to do either something like `o365 login [url]` (optional URL parameter) or `o365 spo login <url>`, which could be used only to set the tenant URL without issuing a login prompt (re-consider command name).
 - ✅ centralize issuing http requests
 - ✅ see if we could benefit of using gzip
+- ✅ add support for handling throttling
 
 Questions, comments, suggestions? Let's talk @ https://gitter.im/office365-cli/cli
