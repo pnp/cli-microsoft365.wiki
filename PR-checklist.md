@@ -13,7 +13,6 @@
 - doesn't retrieve form digest if not necessary
 - if the request uses `json: true`, failed promise is handled using handleRejectedODataJsonPromise
 - escapes user input in XML and URL
-- sets request headers using the Utils.getRequestHeaders method
 - has relevant examples
 - examples use long names of options rather than short ones
 - it has an md help page
