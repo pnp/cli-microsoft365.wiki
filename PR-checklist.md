@@ -7,7 +7,6 @@
 - all code samples start with `m365`
 - command class is named as follows [Service][Command]Command, eg. SpoWebRemoveCommand
 - it works
-- if command contains a parameter to specify URL, it should use getAccessToken instead of ensureAccessToken
 - command telemetry doesn't track PII
 - doesn't contain commented-out code
 - if it's a remove command, does it have a confirm option
