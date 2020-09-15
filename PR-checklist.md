@@ -4,6 +4,7 @@
 - matches the spec
 - has correct name
 - has help in command
+- all code samples start with `m365`
 - command class is named as follows [Service][Command]Command, eg. SpoWebRemoveCommand
 - it works
 - if command contains a parameter to specify URL, it should use getAccessToken instead of ensureAccessToken
