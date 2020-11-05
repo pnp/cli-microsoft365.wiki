@@ -11,7 +11,7 @@
 - doesn't contain commented-out code
 - if it's a remove command, does it have a confirm option
 - doesn't retrieve form digest if not necessary
-- if the request uses `json: true`, failed promise is handled using handleRejectedODataJsonPromise
+- if the request uses `responseType: 'json'`, failed promise is handled using handleRejectedODataJsonPromise
 - escapes user input in XML and URL
 - has relevant examples
 - examples use long names of options rather than short ones
