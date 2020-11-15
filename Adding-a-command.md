@@ -33,7 +33,7 @@ In the **./docs/manual/docs/cmd/[service]** folder, create new file for your com
 
 ## Implement command
 
-Each command in the CLI for Microsoft 365 is defined as a class extending the [Command](../tree/master/src/Command.ts) base class. At minimum a command must define `name`, `description`, `commandAction` and `commandHelp`:
+Each command in the CLI for Microsoft 365 is defined as a class extending the [Command](../tree/master/src/Command.ts) base class. At minimum a command must define `name`, `description` and `commandAction`:
 
 ```ts
 import config from '../../../config';
@@ -41,8 +41,6 @@ import commands from '../commands';
 import Command, {
   CommandHelp
 } from '../../../Command';
-
-const vorpal: Vorpal = require('../../../vorpal-init');
 
 class MyCommand extends Command {
   public get name(): string {
@@ -57,21 +55,6 @@ class MyCommand extends Command {
     // command implementation goes here
 
     cb(); // notify that the command completed
-  }
-
-  public commandHelp(args: CommandArgs, log: (help: string) => void): void {
-    const chalk = vorpal.chalk;
-    log(vorpal.find(commands.MYCOMMAND).helpInformation());
-    log(
-      `  Remarks:
-
-    Here are some additional considerations when using this command.
-
-  Examples:
-
-    ${commands.MYCOMMAND}
-      example one of using the command
-`);
   }
 }
 
@@ -138,34 +121,6 @@ class SpoMyCommand extends Command {
 
 > **Important:** if you don't pass the error that occurred to the callback, the CLI will exit with a 0 error code indicating a successful execution. If you use the CLI in a script, the script would continue executing which could lead to incorrect results.
 
-### Defining command help
-
-Vorpal, the engine upon which the CLI for Microsoft 365 is built, renders rudimentary help for each command. In the CLI for Microsoft 365 we extend this basic information with additional remarks and examples to help users work with the CLI.
-
-When building command help, you can get the standard help from Vorpal by calling: `vorpal.find('commandname').helpInformation()`. Using the `log` method you can include additional information.
-
-```ts
-class SpoMyCommand extends Command {
-  // ...
-  public commandHelp(args: CommandArgs, log: (help: string) => void): void {
-    const chalk = vorpal.chalk;
-    log(vorpal.find(commands.MYCOMMAND).helpInformation());
-    log(
-        `  Remarks:
-
-    Here are some additional considerations when using this command.
-
-  Examples:
-
-    ${commands.MYCOMMAND}
-      example one of using the command
-`);
-  }
-}
-```
-
-> To emphasize important information or references to other commands, you can use **chalk**. See the implementations of existing commands to see how it's used.
-
 ### Export command class instance
 
 Finish the implementation of your command, by exporting the instance of the command class:
@@ -178,7 +133,7 @@ On runtime, CLI for Microsoft 365 iterates through all JavaScript files in the *
 
 ### Additional command capabilities
 
-When building CLI for Microsoft 365 commands, you can use additional features such as optional and required arguments, autocomplete or validation. For more information see the [Vorpal command API documentation](https://github.com/dthree/vorpal/wiki/API-%7C-vorpal.command).
+When building CLI for Microsoft 365 commands, you can use additional features such as optional and required arguments, autocomplete or validation. 
 
 ## Implement unit tests
 
@@ -210,13 +165,11 @@ Once you're done with your unit tests, run `npm test` to verify that you're cove
 
 Each command has a corresponding manual page. The contents of this page are almost identical to the help implemented in the command itself. This way, users working with the CLI can get the help directly inside the CLI, while users interested in the capabilities of the CLI, can browse through the help pages published on the Internet.
 
-Start filling the help page contents by starting the CLI for Microsoft 365 and requesting help for your command:
+In the CLI for Microsoft 365 we extend this basic information with additional remarks and examples to help users work with the CLI. The CLI will look in the **./docs/manual/docs/cmd/[service]** folder for your documentation file and output to users when requesting help for your command:
 
 ```sh
 m365 spo my-command --help
 ```
-
-Copy the output of the command and use as a starting point for creating the documentation page. The main difference between the help displayed in the CLI and the manual page is the formatting. In the command line, the CLI uses chalk to emphasize information. The manual uses Markdown to format the output. To maintain consistency, refer to other manual pages to see how they are structured and how the information is presented.
 
 ## That's it
 
