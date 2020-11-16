@@ -38,9 +38,7 @@ Each command in the CLI for Microsoft 365 is defined as a class extending the [C
 ```ts
 import config from '../../../config';
 import commands from '../commands';
-import Command, {
-  CommandHelp
-} from '../../../Command';
+import Command from '../../../Command';
 
 class MyCommand extends Command {
   public get name(): string {
