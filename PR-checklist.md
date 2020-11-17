@@ -11,6 +11,7 @@
 - doesn't retrieve form digest if not necessary
 - if the request uses `responseType: 'json'`, failed promise is handled using `handleRejectedODataJsonPromise`
 - escapes user input in XML and URL
+- verbose and debug output are logged to stderr (`logger.logToStderr` instead of `logger.log`)
 - it has an md help page
 - all code samples start with `m365`
 - has relevant examples
