@@ -12,6 +12,7 @@
 - if the request uses `responseType: 'json'`, failed promise is handled using `handleRejectedODataJsonPromise`
 - escapes user input in XML and URL
 - verbose and debug output are logged to stderr (`logger.logToStderr` instead of `logger.log`)
+- command doesn't do conditional output in JSON output mode in code. Instead, it defines default properties using the `defaultProperties` Command method
 - it has an md help page
 - all code samples start with `m365`
 - has relevant examples
