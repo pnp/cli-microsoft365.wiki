@@ -3,19 +3,18 @@
 - 100% coverage
 - matches the spec
 - has correct name
-- has help in command
-- all code samples start with `m365`
 - command class is named as follows [Service][Command]Command, eg. SpoWebRemoveCommand
 - it works
 - command telemetry doesn't track PII
 - doesn't contain commented-out code
 - if it's a remove command, does it have a confirm option
 - doesn't retrieve form digest if not necessary
-- if the request uses `responseType: 'json'`, failed promise is handled using handleRejectedODataJsonPromise
+- if the request uses `responseType: 'json'`, failed promise is handled using `handleRejectedODataJsonPromise`
 - escapes user input in XML and URL
+- it has an md help page
+- all code samples start with `m365`
 - has relevant examples
 - examples use long names of options rather than short ones
-- it has an md help page
 - md help page is referenced in the toc
-- help in md is the same as help in the command
+- help in md is the same as help in the command (command description and options)
 - has only one commit (if not squash)
