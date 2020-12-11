@@ -27,19 +27,25 @@ If you renamed files:
 
 ### Documentation
 
-CLI for Microsoft 365 uses [MkDocs](http://www.mkdocs.org) to publish documentation pages. See more information about installing MkDocs on your operating system at [http://www.mkdocs.org/#installation](http://www.mkdocs.org/#installation).
+CLI for Microsoft 365 uses [MkDocs](http://www.mkdocs.org) to publish documentation pages. For simplicity, we recommend using the MkDocs Material Docker container which contains all dependencies installed.
 
-CLI for Microsoft 365 documentation uses the `mkdocs-material` theme. See more information about installing mkdocs-material on your operating system at [https://squidfunk.github.io/mkdocs-material](https://squidfunk.github.io/mkdocs-material).
+#### Preview docs using the Docker container
 
-Once you have MkDocs installed on your machine, in the command line:
+If you're using Visual Studio Code and have the [Docker extension](https://code.visualstudio.com/docs/containers/overview?WT.mc_id=containers-0000-wmastyka) installed, you can run preview the docs using the container either by executing the `Run docs container` task, or, if you have pulled the image previously, from the **Images** pane by running the MkDocs container interactively. This article explains [working with Docker containers using VSCode](https://blog.mastykarz.nl/docker-containers-visual-studio-code-extension/) in more detail.
 
-- run `cd ./docs` to change directory to where the docs are stored
-- run `mkdocs serve` to start the local web server with MkDocs and view the documentation in the web browser
-
-Alternatively, you can use the mkdocs-material Docker image to test documentation. In order to use docker you are required to specify the correct material version:
+Alternatively, you can run the container in command-line:
 
 - on macOS:
   - run `cd ./docs` to change directory to where the docs are stored
   - run `docker run --rm -it -p 8000:8000 -v ${PWD}:/docs squidfunk/mkdocs-material:3.1.0` to start the local web server with MkDocs and view the documentation in the web browser
 - on Windows:
   - run `docker run --rm -it -p 8000:8000 -v c:/projects/cli-microsoft365/docs:/docs squidfunk/mkdocs-material:3.1.0` to start the local web server with MkDocs and view the documentation in the web browser
+
+#### Preview docs using MkDocs installed on your machine.
+
+If you want, you can also install MkDocs on your machine. See more information about installing MkDocs on your operating system at [http://www.mkdocs.org/#installation](http://www.mkdocs.org/#installation). CLI for Microsoft 365 documentation uses the `mkdocs-material` theme. See more information about installing mkdocs-material on your operating system at [https://squidfunk.github.io/mkdocs-material](https://squidfunk.github.io/mkdocs-material).
+
+Once you have MkDocs installed on your machine, in the command line:
+
+- run `cd ./docs` to change directory to where the docs are stored
+- run `mkdocs serve` to start the local web server with MkDocs and view the documentation in the web browser
