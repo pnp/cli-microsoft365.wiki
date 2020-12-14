@@ -18,5 +18,5 @@
 - has relevant examples
 - examples use long names of options rather than short ones
 - md help page is referenced in the toc
-- help in md is the same as help in the command (command description and options)
+- md help page contains the marker to include global options rather than list them explicitly
 - has only one commit (if not squash)
