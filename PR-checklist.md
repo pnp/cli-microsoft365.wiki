@@ -5,6 +5,7 @@
 - has correct name
 - command class is named as follows [Service][Command]Command, eg. SpoWebRemoveCommand
 - it works
+- if it's a list command, it has a readable output in the text mode (ideally, each item fits in one row of 130 chars)
 - command telemetry doesn't track PII
 - doesn't contain commented-out code
 - if it's a remove command, does it have a confirm option
