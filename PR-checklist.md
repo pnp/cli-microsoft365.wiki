@@ -20,4 +20,5 @@
 - examples use long names of options rather than short ones
 - md help page is referenced in the toc
 - md help page contains the marker to include global options rather than list them explicitly
+- there are no warnings (lines that begin with `WARNING -`) when building docs
 - has only one commit (if not squash)
