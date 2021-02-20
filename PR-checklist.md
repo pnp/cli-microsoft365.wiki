@@ -9,6 +9,7 @@
 - command telemetry doesn't track PII
 - doesn't contain commented-out code
 - if it's a remove command, does it have a confirm option
+- if it's a bugfix, the PR contains a test for the use-case that's fixed
 - doesn't retrieve form digest if not necessary
 - if the request uses `responseType: 'json'`, failed promise is handled using `handleRejectedODataJsonPromise`
 - escapes user input in XML and URL
