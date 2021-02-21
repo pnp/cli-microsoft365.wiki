@@ -26,3 +26,6 @@ We appreciate your initiative and would love to integrate your work with the res
 - let us know what's in the PR: is it a new command, bug fix or a minor update in the docs? The clearer the information you provide, the quicker your PR can be verified and merged
 - ideally 1 PR = 1 commit - this makes it easier to keep the log clear for everyone and track what's changed. If you're new to working with git, we'll squash your commits for you when merging your changes into the main repo
 - don't worry about changing the version or adding yourself to the list of contributors in package.json. We'll do that for you when merging your changes.
+
+> If you are not using the latest version of npm, you may notice that the file `npm-shrinkwrap.json` has changed after you have run the command `npm i`.
+You need not commit this change into your branch unless you have added new dependencies for the project. Most of the time the maintainers will take care of the project dependencies.
