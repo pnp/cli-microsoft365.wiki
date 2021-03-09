@@ -2,6 +2,7 @@ Following is an overview of guides for this project. If you're considering contr
 
 - [Contributing](../blob/master/CONTRIBUTING.md) - how you can contribute to the project
 - [Minimal Path to Awesome](./Minimal-Path-to-Awesome) - setup your development environment
+  - [Github Codespaces & Visual Studio Code Remote Development Container](./GitHub-Codespaces-&-Visual-Studio-Remote-Development-Container)
 - [Adding new command](./Adding-a-command) - how to add a new command to the CLI
 - [Submitting a PR](./Submitting-a-PR) - how to submit a PR
 - [PR checklist](./PR-checklist) - how PRs are reviewed
