@@ -5,3 +5,4 @@
 - [Adding new command](./Adding-a-command)
 - [Submitting a PR](./Submitting-a-PR)
 - [PR checklist](./PR-checklist)
+- [Github Codespaces & Visual Studio Code Remote Development Container](./GitHub-Codespaces-&-Visual-Studio-Remote-Development-Container)
