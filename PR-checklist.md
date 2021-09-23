@@ -2,6 +2,7 @@
 - all tests pass
 - 100% coverage
 - matches the spec
+- command options follow the naming convention
 - has correct name
 - command class is named as follows [Service][Command]Command, eg. SpoWebRemoveCommand
 - it works
