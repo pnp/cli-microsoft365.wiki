@@ -37,9 +37,9 @@ Alternatively, you can run the container in command-line:
 
 - on macOS:
   - run `cd ./docs` to change directory to where the docs are stored
-  - run `docker run --rm -it -p 8000:8000 -v ${PWD}:/docs squidfunk/mkdocs-material:3.1.0` to start the local web server with MkDocs and view the documentation in the web browser
+  - run `docker run --rm -it -p 8000:8000 -v ${PWD}:/docs squidfunk/mkdocs-material:7.1.7` to start the local web server with MkDocs and view the documentation in the web browser
 - on Windows:
-  - run `docker run --rm -it -p 8000:8000 -v c:/projects/cli-microsoft365/docs:/docs squidfunk/mkdocs-material:3.1.0` to start the local web server with MkDocs and view the documentation in the web browser
+  - run `docker run --rm -it -p 8000:8000 -v c:/projects/cli-microsoft365/docs:/docs squidfunk/mkdocs-material:7.1.7` to start the local web server with MkDocs and view the documentation in the web browser
 
 #### Preview docs using MkDocs installed on your machine.
 
