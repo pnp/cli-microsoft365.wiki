@@ -43,9 +43,17 @@ Alternatively, you can run the container in command-line:
 
 #### Preview docs using MkDocs installed on your machine.
 
-If you want, you can also install MkDocs on your machine. See more information about installing MkDocs on your operating system at [http://www.mkdocs.org/#installation](http://www.mkdocs.org/#installation). CLI for Microsoft 365 documentation uses the `mkdocs-material` theme. See more information about installing mkdocs-material on your operating system at [https://squidfunk.github.io/mkdocs-material](https://squidfunk.github.io/mkdocs-material).
+If you want, you can also install MkDocs on your machine. See more information about installing MkDocs on your operating system at [http://www.mkdocs.org/#installation](http://www.mkdocs.org/#installation).
+
+CLI for Microsoft 365 documentation currently uses `mkdocs-material` theme v7.1.1. See more information about installing mkdocs-material on your operating system at [https://squidfunk.github.io/mkdocs-material](https://squidfunk.github.io/mkdocs-material).
+
+In order to run documentation locally, you can install MkDocs with `pip` (the [Python package manager](https://pip.readthedocs.io/en/stable/installing/)) then install the appropriate `mkdocs-material` version:
+
+```
+pip install mkdocs mkdocs-material==7.1.7 pymdown-extensions==9.0
+```
 
 Once you have MkDocs installed on your machine, in the command line:
 
-- run `cd ./docs` to change directory to where the docs are stored
-- run `mkdocs serve` to start the local web server with MkDocs and view the documentation in the web browser
+run `cd ./docs` to change directory to where the docs are stored
+run `mkdocs serve` to start the local web server with MkDocs and view the documentation in the web browser
