@@ -6,12 +6,12 @@ Each command consists of three files:
 
 - command implementation, located under **./src/m365/[service]/commands**, eg. *./src/m365/spo/commands/login.ts*
 - command unit tests, located under **./src/m365/[service]/commands**, eg. *./src/m365/spo/commands/login.spec.ts*
-- command documentation page, located under **./docs/manual/docs/cmd/[service]**, eg. *./docs/manual/docs/cmd/spo/login.md*
+- command documentation page, located under **./docs/docs/cmd/[service]**, eg. *./docs/docs/cmd/spo/login.md*
 
 Additionally, each command is listed in:
 
 - list of all commands for the given service, located in **./src/m365/[service]/commands.ts**, eg. *./src/m365/spo/commands.ts*
-- the documentation table of contents, located in **./docs/manual/mkdocs.yml**
+- the documentation table of contents, located in **./docs/mkdocs.yml**
 
 ## Add new files
 
@@ -27,7 +27,7 @@ In the **./src/m365/[service]/commands.ts** file, define a constant with your co
 
 ### Add the command manual page
 
-In the **./docs/manual/docs/cmd/[service]** folder, create new file for your command's help page: **my-command.md**. Next, open the **./docs/manual/mkdocs.yml** file and add the reference to the **my-command.md** file in the table of contents.
+In the **./docs/docs/cmd/[service]** folder, create new file for your command's help page: **my-command.md**. Next, open the **./docs/mkdocs.yml** file and add the reference to the **my-command.md** file in the table of contents.
 
 > The table of contents is organized alphabetically so that users can quickly find the command they are looking for.
 
@@ -163,7 +163,7 @@ Once you're done with your unit tests, run `npm test` to verify that you're cove
 
 Each command has a corresponding manual page. The contents of this page are almost identical to the help implemented in the command itself. This way, users working with the CLI can get the help directly inside the CLI, while users interested in the capabilities of the CLI, can browse through the help pages published on the Internet.
 
-In the CLI for Microsoft 365 we extend this basic information with additional remarks and examples to help users work with the CLI. The CLI will look in the **./docs/manual/docs/cmd/[service]** folder for your documentation file and output to users when requesting help for your command:
+In the CLI for Microsoft 365 we extend this basic information with additional remarks and examples to help users work with the CLI. The CLI will look in the **./docs/docs/cmd/[service]** folder for your documentation file and output to users when requesting help for your command:
 
 ```sh
 m365 spo my-command --help
