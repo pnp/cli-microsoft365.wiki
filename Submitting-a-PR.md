@@ -9,7 +9,7 @@ We appreciate your initiative and would love to integrate your work with the res
     # assuming you are in the folder of your locally cloned fork....
     git checkout main
 
-    # assuming you have a remote named `upstream` pointing to the official **office365-cli** repo
+    # assuming you have a remote named `upstream` pointing to the official **cli-microsoft365** repo
     git fetch upstream
 
     # update your local main branch to be a mirror of what's in the main repo
