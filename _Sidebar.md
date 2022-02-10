@@ -6,3 +6,4 @@
 - [Adding new command](./Adding-a-command)
 - [Submitting a PR](./Submitting-a-PR)
 - [PR checklist](./PR-checklist)
+- [Spec checklist](./Spec-checklist)
