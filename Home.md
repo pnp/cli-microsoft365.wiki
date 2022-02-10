@@ -6,4 +6,5 @@ Following is an overview of guides for this project. If you're considering contr
 - [Adding new command](./Adding-a-command) - how to add a new command to the CLI
 - [Submitting a PR](./Submitting-a-PR) - how to submit a PR
 - [PR checklist](./PR-checklist) - how PRs are reviewed
+- [Spec checklist](./Spec-checklist) - how we define spec for new commands and enhancements
 
