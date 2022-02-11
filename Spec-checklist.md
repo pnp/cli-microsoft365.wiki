@@ -15,6 +15,7 @@
 - if there are additional considerations for implementation/usage they are included in the spec and later in the docs
 - if the command requires additional scopes that aren't available in the CLI, these scopes are included in the spec
 - if the command uses a preview API, it explicitly mentions it in the spec and later in the docs
+- if the command return multiple values the specs explains what properties are returned for csv and text output
 
 ## Enhancement
 
@@ -22,6 +23,7 @@
   - rename a command
   - rename an option
   - change the command output other than add new properties
+  - the command implementation switches from `v1.0` to a `beta` Microsoft Graph endpoint even if the output would not change 
 - if the enhancement is a breaking change, it's labeled as a breaking change and the PR must open to the next major version branch not main. Spec mentions this explicitly
 - if the enhancement introduces new options they're included in the spec following the same guidelines as for new commands
 - if the enhancement introduces new functionality (new options or considerations), it explicitly mentions that docs should be updated in the PR
