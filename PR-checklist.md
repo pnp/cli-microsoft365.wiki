@@ -9,6 +9,7 @@
 - if it's a list command, it has a readable output in the text mode (ideally, each item fits in one row of 130 chars)
 - command telemetry doesn't track PII
 - doesn't contain commented-out code
+- doesn't contain `any` types but instead uses specific types
 - if it's a remove command, does it have a confirm option
 - if it's a bugfix, the PR contains a test for the use-case that's fixed
 - doesn't retrieve form digest if not necessary
@@ -23,4 +24,5 @@
 - md help page is referenced in the toc
 - md help page contains the marker to include global options rather than list them explicitly
 - there are no warnings (lines that begin with `WARNING -`) when building docs
+- if it's a sample, the sample is properly formatted and indented
 - has only one commit (if not squash)
