@@ -159,6 +159,8 @@ See the existing test files to get a better understanding of how they are struct
 
 Once you're done with your unit tests, run `npm test` to verify that you're covering all code and branches of your command with your unit tests.
 
+For more information about working with tests in CLI for Microsoft 365, check out [this awesome article by Martin Lingstuyl](https://www.blimped.nl/getting-started-testing-your-microsoft365-cli-contributions/).
+
 ## Write help page
 
 Each command has a corresponding manual page. The contents of this page are almost identical to the help implemented in the command itself. This way, users working with the CLI can get the help directly inside the CLI, while users interested in the capabilities of the CLI, can browse through the help pages published on the Internet.
