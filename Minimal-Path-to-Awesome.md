@@ -11,7 +11,7 @@ Before you start contributing to this project, you will need Node.js@14 and npm@
 - in the command line:
   - run `npm i` to restore dependencies
   - run `npm run build` to build the project
-  - run `npm test` to run test and check current code coverage
+  - run `npm test` to run test and check current code coverage (check out [this awesome article by Martin Lingstuyl](https://www.blimped.nl/getting-started-testing-your-microsoft365-cli-contributions/) for more information)
   - run `npm link` to install the project locally. This is useful if you want to test your changes to the CLI in the CLI itself. After linking the local package, you can start your local version of the CLI by typing in the command line `m365`.
 
 > If you installed the CLI globally using the `npm i -g @pnp/cli-microsoft365` command, we recommend that you uninstall it first, before running `npm link`
