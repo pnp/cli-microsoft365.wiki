@@ -15,6 +15,13 @@ Our development environments contain the following dependencies
 - zsh-syntax-highlighting
 - spaceship-prompt
 
+We've also bundled the following Visual Studio Code extensions in the container
+
+- ESLint
+- Test Explorer UI
+- Mocha Test Explorer
+- GitLens
+
 We also automate the initial configuration steps for you when the development environment is being created, so we run `npm install` to install the necessary packages from `npm`, `npm run build` to build the CLI source and create a symbolic link by running `npm link` to ensure that when you execute `m365` it uses the code in the `src` directory.
 
 You can use our development environment in the cloud using GitHub Codespaces or locally using Visual Studio Code Remote Development Containers.
