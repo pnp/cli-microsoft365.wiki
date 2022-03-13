@@ -4,11 +4,11 @@ We know that this can be time consuming but also put off potential contributors 
 
 Our development environments contain the following dependencies
 
-- Ubuntu 18.04 inc. sudo, zsh, jq, curl, git & wget
-- PowerShell (7.0.3)
-- node (v12.9.0) & npm (6.14.8)
-- Python3 (3.6.9) & pip3 (9.0.1)
-- MKDocs Material (3.1.0)
+- Ubuntu 20.04 inc. sudo, zsh, jq, curl, git & wget
+- PowerShell (7.1.0)
+- node (v16.14.0) & npm (8.3.1)
+- Python3 (3.8) & pip3 (20.0.2)
+- MKDocs Material (7.1.7)
 - oh-my-zsh (zsh-in-docker)
 - zsh-autosuggestions
 - zsh-completions
