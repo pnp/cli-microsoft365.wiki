@@ -1,7 +1,9 @@
 ## New command
 
+- command isn't introducing duplicate functionality that's already available in another command
 - command name follows the naming convention of `service command (subcommand) verb`
 - command name aligns as much as possible with existing commands and groups
+- command name aligns with the underlying API where appropriate
 - command name ends with a verb
 - all nouns in the command name are singular
 - options follow the naming convention of not repeating the last noun, eg. `spo web get --url` instead of `spo web get --webUrl`
