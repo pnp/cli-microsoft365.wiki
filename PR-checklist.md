@@ -17,6 +17,7 @@
 - escapes user input in XML and URL
 - verbose and debug output are logged to stderr (`logger.logToStderr` instead of `logger.log`)
 - command doesn't do conditional output in JSON output mode in code. Instead, it defines default properties using the `defaultProperties` Command method
+- if it has multiple options where user is required to use either one, these options are defined using an optionSet and there is no specific validation logic in the command's validate method
 - it has an md help page
 - all code samples start with `m365`
 - has relevant examples
