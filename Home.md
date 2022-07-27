@@ -7,4 +7,5 @@ Following is an overview of guides for this project. If you're considering contr
 - [Submitting a PR](./Submitting-a-PR) - how to submit a PR
 - [PR checklist](./PR-checklist) - how PRs are reviewed
 - [Spec checklist](./Spec-checklist) - how we define spec for new commands and enhancements
+- [What to expect during a PR review](./What-to-expect-during-a-Pull-request-review) - life cycle of a PR
 
