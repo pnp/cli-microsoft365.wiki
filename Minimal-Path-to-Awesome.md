@@ -37,20 +37,20 @@ Alternatively, you can run the container in command-line:
 
 - on macOS:
   - run `cd ./docs` to change directory to where the docs are stored
-  - run `docker run --rm -it -p 8000:8000 -v ${PWD}:/docs squidfunk/mkdocs-material:7.1.7` to start the local web server with MkDocs and view the documentation in the web browser
+  - run `docker run --rm -it -p 8000:8000 -v ${PWD}:/docs squidfunk/mkdocs-material:8.3.6` to start the local web server with MkDocs and view the documentation in the web browser
 - on Windows:
-  - run `docker run --rm -it -p 8000:8000 -v c:/projects/cli-microsoft365/docs:/docs squidfunk/mkdocs-material:7.1.7` to start the local web server with MkDocs and view the documentation in the web browser
+  - run `docker run --rm -it -p 8000:8000 -v c:/projects/cli-microsoft365/docs:/docs squidfunk/mkdocs-material:8.3.6` to start the local web server with MkDocs and view the documentation in the web browser
 
 #### Preview docs using MkDocs installed on your machine.
 
 If you want, you can also install MkDocs on your machine. See more information about installing MkDocs on your operating system at [http://www.mkdocs.org/#installation](http://www.mkdocs.org/#installation).
 
-CLI for Microsoft 365 documentation currently uses `mkdocs-material` theme v7.1.1. See more information about installing mkdocs-material on your operating system at [https://squidfunk.github.io/mkdocs-material](https://squidfunk.github.io/mkdocs-material).
+CLI for Microsoft 365 documentation currently uses `mkdocs-material` theme v8.3.6. See more information about installing mkdocs-material on your operating system at [https://squidfunk.github.io/mkdocs-material](https://squidfunk.github.io/mkdocs-material).
 
 In order to run documentation locally, you can install MkDocs with `pip` (the [Python package manager](https://pip.readthedocs.io/en/stable/installing/)) then install the appropriate `mkdocs-material` version:
 
 ```
-pip install mkdocs mkdocs-material==7.1.7 pymdown-extensions==9.0
+pip install mkdocs mkdocs-material==8.3.6 pymdown-extensions==9.5 pygments==2.12
 ```
 
 Once you have MkDocs installed on your machine, in the command line:
