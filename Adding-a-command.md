@@ -49,10 +49,9 @@ class MyCommand extends Command {
     return 'My command';
   }
 
-  public commandAction(cmd: CommandInstance, args: CommandArgs, cb: (err?: any) => void): void {
+  public async commandAction(cmd: CommandInstance, args: CommandArgs): Promise<void> {
     // command implementation goes here
 
-    cb(); // notify that the command completed
   }
 }
 
@@ -63,16 +62,28 @@ Depending on your command and the service for which you're building the command,
 
 ### Tracking command usage
 
-The CLI for Microsoft 365 tracks usage of the different commands using Azure Application Insights. By default, for each command the CLI tracks its name and whether it's been executed in debug/verbose mode or not. If your command has additional properties that should be included in the telemetry, you can define them by overriding the **getTelemetryProperties** property and adding your properties to the **telemetryProps** object:
+The CLI for Microsoft 365 tracks usage of the different commands using Azure Application Insights. By default, for each command the CLI tracks its name and whether it's been executed in debug/verbose mode or not. If your command has additional properties that should be included in the telemetry, you can define them by implementing the **#initTelemetry** method and adding your properties to the **this.telemetryProperties** object:
 
 ```ts
 class SpoMyCommand extends Command {
+  constructor() {
+    super();
+  
+    this.#initTelemetry();
+    // ...
+  }
   // ...
 
-  public getTelemetryProperties(args: CommandArgs): any {
-    const telemetryProps: any = super.getTelemetryProperties(args);
-    telemetryProps.cdnType = args.options.type || 'Public';
-    return telemetryProps;
+  #initTelemetry(): void {
+    this.telemetry.push((args: CommandArgs) => {
+      Object.assign(this.telemetryProperties, {
+        id: typeof args.options.id !== 'undefined',
+        name: typeof args.options.name !== 'undefined',
+        listTitle: typeof args.options.listTitle !== 'undefined',
+        listId: typeof args.options.listId !== 'undefined',
+        listUrl: typeof args.options.listUrl !== 'undefined'
+      });
+    });
   }
 
   // ...
@@ -81,43 +92,23 @@ class SpoMyCommand extends Command {
 
 > **Important:** if your command requires URLs or other user-defined strings, you **should not** include them in the telemetry as these strings might include personal or confidential information that we shouldn't have access to.
 
-### Notifying when command action executed
+### Error handling
 
-When executing the command completed, you should notify the CLI of it, by calling the callback method which is the last argument in the function returned in the **commandAction** method:
-
-```ts
-class SpoMyCommand extends Command {
-  // ...
-
-  public commandAction(cmd: CommandInstance, args: CommandArgs, cb: (err?: any) => void): void {
-    // command implementation goes here
-
-    cb(); // notify that the command completed
-  }
-
-  // ...
-}
-```
-
-> **Important:** if you don't call the callback method, the CLI won't exit to the command prompt and users won't be able to run additional commands.
-
-If an error occurred while executing the command, pass the error message that should be displayed to the user to the callback method:
+If an error occurred while executing the command, throw the error message that should be displayed to the user:
 
 ```ts
 class SpoMyCommand extends Command {
   // ...
 
-  public commandAction(cmd: CommandInstance, args: CommandArgs, cb: (err?: any) => void): void {
+  public async commandAction(cmd: CommandInstance, args: CommandArgs): Promise<void> {
     // command implementation goes here
 
-    cb('An error has occurred'); // notify that an error has occurred
+    throw 'An error has occurred'; // notify that an error has occurred
   }
 
   // ...
 }
 ```
-
-> **Important:** if you don't pass the error that occurred to the callback, the CLI will exit with a 0 error code indicating a successful execution. If you use the CLI in a script, the script would continue executing which could lead to incorrect results.
 
 ### Export command class instance
 
