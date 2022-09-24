@@ -9,7 +9,10 @@ We appreciate your initiative and would love to integrate your work with the res
     # assuming you are in the folder of your locally cloned fork....
     git checkout main
 
-    # assuming you have a remote named `upstream` pointing to the official **cli-microsoft365** repo
+    # if you have no upstream yet run the command below. This has to be done only once
+    git remote add upstream https://github.com/pnp/cli-microsoft365.git
+
+    # assuming you have a remote named `upstream` pointing to the official cli-microsoft365 repo
     git fetch upstream
 
     # update your local main branch to be a mirror of what's in the main repo
