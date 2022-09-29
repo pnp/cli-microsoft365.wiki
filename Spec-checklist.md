@@ -7,6 +7,7 @@
 - command name ends with a verb
 - all nouns in the command name are singular
 - options follow the naming convention of not repeating the last noun, eg. `spo web get --url` instead of `spo web get --webUrl`
+- options follow the lowerCamelCase naming convention.
 - required options are denoted as `--required <required>`
 - optional options are denoted as `--optional [optional]`
 - shorts use a single dash followed by a single letter, eg `-i` instead of `-id`
