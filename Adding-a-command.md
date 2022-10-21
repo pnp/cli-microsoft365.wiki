@@ -58,7 +58,7 @@ class MyCommand extends Command {
 module.exports = new MyCommand();
 ```
 
-Depending on your command and the service for which you're building the command, there might be a base class that you can use to simplify the implementation. For example for SPO, you can inherit from the [SpoCommand](../tree/master/src/m365/spo/SpoCommand.ts) base class. This class contains a number of helper methods simplifying your implementation.
+Depending on your command and the service for which you're building the command, there might be a base class that you can use to simplify the implementation. For example for SPO, you can inherit from the [SpoCommand](../../blob/main/src/m365/base/SpoCommand.ts) base class. This class contains a number of helper methods simplifying your implementation.
 
 ### Tracking command usage
 
