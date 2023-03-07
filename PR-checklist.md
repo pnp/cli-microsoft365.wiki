@@ -27,3 +27,5 @@
 - there are no warnings (lines that begin with `WARNING -`) when building docs
 - if it's a sample, the sample is properly formatted and indented
 - has only one commit (if not squash)
+- uses single quotes `' '` for strings
+- uses `async/await` instead of `promise/then`
