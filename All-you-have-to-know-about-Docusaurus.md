@@ -210,8 +210,8 @@ Note that we don't add the file extension to the path like we did in MkDocs.
 If you are looking for a brief checklist of what you should change, look no further!
 
 - [ ] [Update file extension](#file-extension)
-- [ ] [Update options](#options)
-- [ ] [Update global options](#global-options)
+- [ ] [Update options](#options) (for command pages only)
+- [ ] [Update global options](#global-options) (for command pages only)
 - [ ] [Update admonitions](#admonitions)
 - [ ] [Update tabs](#tabs)
-- [ ] [Update the navigation](#navigation) (for command pages)
+- [ ] [Update the navigation](#navigation) (for command pages only)
