@@ -71,6 +71,8 @@ New syntax:
 ```
 ````
 
+<br />
+
 **Action:** Surround command-specific options with ` ```md defintion-list ` at the start and ` ``` ` at the end.
 
 ### Global options
@@ -88,6 +90,8 @@ import Global from '/docs/cmd/_global.mdx';
 
 <Global />
 ```
+
+<br />
 
 **Action:** Import the global component at the top of the page and place `<Global />` under the command-specific options.
 
@@ -118,13 +122,94 @@ Docusaurus has 5 types of admonitions you can choose from:
 
 ![image](https://github.com/pnp/cli-microsoft365/assets/11723921/9757735a-d76c-41d5-bfaa-bc20dc9c0d1d)
 
+<br />
+
 **Action:** Replace old MkDocs syntax with the new Docusaurus syntax.
+
+### Tabs
+
+We use tabs to display different types of responses for commands (`json`, `text`, `csv`, `markdown`), and also to distinguish different languages among code samples. The Docusaurus syntax is slightly different than what we used for MkDocs. First of all, we have to import 2 components in the page. After this, we can use the components on the page.
+
+New syntax:
+
+````tsx
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+## Response
+
+<Tabs>
+  <TabItem value="JSON">
+
+  ```json
+  // JSON response
+  ```
+
+  </TabItem>
+  <TabItem value="Text">
+
+  ```text
+  // Text response
+  ```
+
+  </TabItem>
+  <TabItem value="CSV">
+
+  ```csv
+  // CSV response
+  ```
+
+  </TabItem>
+  <TabItem value="Markdown">
+
+  ```md
+  // Markdown response
+  ```
+
+  </TabItem>
+</Tabs>
+
+````
+
+<br />
+
+**Action:** Import the `Tabs` and `TabItem` components on the top of the page. Use `Tabs` to create a list and surround every response with a `TabItem` component.
+
+### Navigation
+
+Using MkDocs, we had to update the navigation on the left side to make sure that people could reach the page we just created. Great news, for all pages apart from the `Commands` pages this is no longer needed. Pages will be automatically included in the navigation! So if you are not migrating a command page, you can just skip this step.
+
+For command pages, we chose to create our own navigation structure. Because command pages are not always sorted alphabetically, it was becoming difficult to change the order easily. Therefore we created our own navigation structure object. It works kinda similar to MkDocs, all you should do is add a link to a page and a title.
+
+The structure of our left navigation is now stored in the file `docs/src/config/sidebars.js`. For example, command `aad user add` would look like this:
+
+New syntax:
+
+```json
+{
+  "Azure Active Directory (aad)": [
+    {
+      "user": [
+        {
+          "type": "doc",
+          "label": "user add",
+          "id": "cmd/aad/user/user-add"
+        }
+      ]
+    }
+  ]
+}
+```
+
+**Action:** Add your navigation label to file `docs/src/config/sidebars.js`, only when adding a command page. For other pages, you can ignore this step.
 
 ### TL;DR
 
-If you are looking for a brief checklist of what you should change:
+If you are looking for a brief checklist of what you should change, look no further!
 
 - [ ] [Update file extension](#file-extension)
 - [ ] [Update options](#options)
 - [ ] [Update global options](#global-options)
 - [ ] [Update admonitions](#admonitions)
+- [ ] [Update tabs](#tabs)
+- [ ] [Update the navigation](#navigation)
