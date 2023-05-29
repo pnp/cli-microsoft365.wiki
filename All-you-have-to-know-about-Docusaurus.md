@@ -214,4 +214,4 @@ If you are looking for a brief checklist of what you should change, look no furt
 - [ ] [Update global options](#global-options)
 - [ ] [Update admonitions](#admonitions)
 - [ ] [Update tabs](#tabs)
-- [ ] [Update the navigation](#navigation)
+- [ ] [Update the navigation](#navigation) (for command pages)
