@@ -201,6 +201,8 @@ New syntax:
 }
 ```
 
+Note that we don't add the file extension to the path like we did in MkDocs.
+
 **Action:** Add your navigation label to file `docs/src/config/sidebars.js`, only when adding a command page. For other pages, you can ignore this step.
 
 ### TL;DR
