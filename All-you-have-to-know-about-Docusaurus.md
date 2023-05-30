@@ -95,7 +95,7 @@ import Global from '/docs/cmd/_global.mdx';
 
 **Action:** Import the global component at the top of the page and place `<Global />` under the command-specific options.
 
-## Admonitions
+### Admonitions
 
 You probably know admonitions as a colorful type of content block used to draw attention to specific information or provide additional context within a documentation page or article. It is a way to highlight important points, warnings, tips, or notes for the readers.
 Using Docusaurus, these admonitions will get a new look and feel, but also a new syntax is used.
