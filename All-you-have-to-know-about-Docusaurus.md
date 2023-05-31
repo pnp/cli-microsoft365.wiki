@@ -59,7 +59,7 @@ Previously, we formatted the command's options in a definition list. We kinda li
 New syntax:
 
 ````
-```md defintion-list
+```md definition-list
 `--displayName <displayName>`
 : The name to display in the address book for the user.
 
