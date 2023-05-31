@@ -117,7 +117,8 @@ After running this command, it may take a minute before the user is effectively 
 
 :::caution My super important warning
 
-This is an admonition with a custom title. It will appear as a caution with a yellow background, but with `My super important warning` as title.
+This is an admonition with a custom title.
+It will appear as a caution with a yellow background, but with 'My super important warning' as title.
 
 :::
 ```
