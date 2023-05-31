@@ -114,6 +114,12 @@ To use this command you must be a Global administrator, User administrator or Pr
 After running this command, it may take a minute before the user is effectively created in the tenant.
 
 :::
+
+:::caution My super important warning
+
+This is an admonition with a custom title. It will appear as a caution with a yellow background, but with `My super important warning` as title.
+
+:::
 ```
 
 Note that it's best practice to keep an empty line before and after the text.
