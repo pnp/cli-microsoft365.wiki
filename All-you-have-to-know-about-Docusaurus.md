@@ -73,7 +73,7 @@ New syntax:
 
 <br />
 
-**Action:** Surround command-specific options with ` ```md defintion-list ` at the start and ` ``` ` at the end.
+**Action:** Surround command-specific options with ` ```md definition-list ` at the start and ` ``` ` at the end.
 
 ### Global options
 
