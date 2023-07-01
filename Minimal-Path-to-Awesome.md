@@ -43,33 +43,14 @@ Command | Description
 
 ### Documentation
 
-CLI for Microsoft 365 uses [MkDocs](http://www.mkdocs.org/) to publish documentation pages. For simplicity, we recommend using the MkDocs Material Docker container which contains all dependencies installed.
+CLI for Microsoft 365 uses [Docusaurus](https://docusaurus.io/) to publish documentation pages. 
 
-#### Preview docs using the Docker container
+#### Preview docs locally
 
-If you're using Visual Studio Code and have the [Docker extension](https://code.visualstudio.com/docs/containers/overview?WT.mc_id=containers-0000-wmastyka) installed, you can run preview the docs using the container either by executing the `Run docs container` task, or if you have pulled the image previously, from the **Images** pane by running the MkDocs container interactively. This article explains [working with Docker containers using VSCode](https://blog.mastykarz.nl/docker-containers-visual-studio-code-extension/) in more detail.
-
-Alternatively, you can run the container in the command-line:
-
-- on macOS:
-  - run `cd ./docs` to change the directory to where the docs are stored
-  - run `docker run --rm -it -p 8000:8000 -v ${PWD}:/docs squidfunk/mkdocs-material:8.3.6` to start the local web server with MkDocs and view the documentation in the web browser
-- on Windows:
-  - run `docker run --rm -it -p 8000:8000 -v c:/projects/cli-microsoft365/docs:/docs squidfunk/mkdocs-material:8.3.6` to start the local web server with MkDocs and view the documentation in the web browser
-
-#### Preview docs using MkDocs installed on your machine.
-
-If you want, you can also install MkDocs on your machine. See more information about installing MkDocs on your operating system at [http://www.mkdocs.org/#installation](http://www.mkdocs.org/#installation).
-
-CLI for Microsoft 365 documentation currently uses `mkdocs-material` theme v8.3.6. See more information about installing mkdocs-material on your operating system at [https://squidfunk.github.io/mkdocs-material](https://squidfunk.github.io/mkdocs-material).
-
-In order to run documentation locally, you can install MkDocs with `pip` (the [Python package manager](https://pip.readthedocs.io/en/stable/installing/)) then install the appropriate `mkdocs-material` version:
+After doing any kind of modifications to the docs it's always good to check them locally before submitting a PR. To run your local development server that will serve CLI for Microsoft 365 docs locally simply go to the `/docs` folder and run
 
 ```
-pip install mkdocs mkdocs-material==8.3.6 pymdown-extensions==9.5 pygments==2.12
+npm run start
 ```
 
-Once you have MkDocs installed on your machine, in the command line:
-
-run `cd ./docs` to change the directory to where the docs are stored
-run `mkdocs serve` to start the local web server with MkDocs and view the documentation in the web browser
+For more information check out [running the development server guide](https://docusaurus.io/docs/installation#running-the-development-server)
