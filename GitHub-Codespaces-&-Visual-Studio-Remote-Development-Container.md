@@ -1,6 +1,6 @@
 One of the difficulties of getting started with a new project is setting up the development environment, installing dependencies and hoping that you've followed all the instructions correctly. 
 
-We know that this can be time consuming but also put off potential contributors to the project, so we've looked at ways in which we can make contributor onboarding as simple as possible, so we have provided a definition for creating an instant development environment that contains all the dependencies needed to contribute to CLI for Microsoft 365, whether that is making code changes or making an update to the documentation, we have you covered.
+We know that this can be time-consuming and also put off potential contributors to the project, so we've looked at ways in which we can make contributor onboarding as simple as possible, so we have provided a definition for creating an instant development environment that contains all the dependencies needed to contribute to CLI for Microsoft 365, whether that is making code changes or making an update to the documentation, we have you covered.
 
 Our development environments contain the following dependencies
 
@@ -8,7 +8,6 @@ Our development environments contain the following dependencies
 - PowerShell (7.1.0)
 - node (v16.14.0) & npm (8.3.1)
 - Python3 (3.8) & pip3 (20.0.2)
-- MKDocs Material (7.1.7)
 - oh-my-zsh (zsh-in-docker)
 - zsh-autosuggestions
 - zsh-completions
@@ -26,7 +25,7 @@ We also automate the initial configuration steps for you when the development en
 
 You can use our development environment in the cloud using GitHub Codespaces or locally using Visual Studio Code Remote Development Containers.
 
-## GitHub Codespaces (Preview)
+## GitHub Codespaces
 
 GitHub Codespaces is an online development environment, hosted by GitHub and powered by Visual Studio Code, that allows you to develop entirely in the cloud. 
 
@@ -40,7 +39,7 @@ To create an instant environment to develop and test the CLI.
 
 ## Local Remote Development Container
 
-If you don't have access to GitHub Codespaces yet, you can still use the development environment definition locally in using Visual Studio Code.
+You may also use the development environment definition locally using Visual Studio Code.
 
 To build and use a remote development container for local development, you first need the below prerequisites installed.
 
@@ -56,4 +55,4 @@ Once the prerequisites are installed
 - You will receive prompt `Folder contains a remote development container`
 - Click `Reopen in Container` to build the remote development container and start the instant development environment
 
-The initial build time will vary dependant on your machine, but is a one time operation (unless we change the container in the future) so the next time you run the CLI in a remote development container the build step will not be required.
+The initial build time will vary depending on your machine, but is a one-time operation (unless we change the container in the future) so the next time you run the CLI in a remote development container the build step will not be required.
