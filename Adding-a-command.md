@@ -1,4 +1,4 @@
-Following article describes how to add a new command to the CLI for Microsoft 365.
+The following article describes how to add a new command to the CLI for Microsoft 365.
 
 ## Command files
 
@@ -6,16 +6,16 @@ Each command consists of three files:
 
 - command implementation, located under **./src/m365/[service]/commands**, eg. *./src/m365/spo/commands/login.ts*
 - command unit tests, located under **./src/m365/[service]/commands**, eg. *./src/m365/spo/commands/login.spec.ts*
-- command documentation page, located under **./docs/docs/cmd/[service]**, eg. *./docs/docs/cmd/spo/login.md*
+- command documentation page, located under **./docs/docs/cmd/[service]**, eg. *./docs/docs/cmd/spo/login.mdx*
 
 Additionally, each command is listed in:
 
 - list of all commands for the given service, located in **./src/m365/[service]/commands.ts**, eg. *./src/m365/spo/commands.ts*
-- the documentation table of contents, located in **./docs/mkdocs.yml**
+- the documentation table of contents, located in **./docs/src/config/sidebars.js**
 
 ## Add new files
 
-Commands are organized by the Microsoft 365 service, such as SharePoint Online (spo), that they apply to. Before building your command, find the right folder corresponding with your command in the project structure.
+Commands are organized by the Microsoft 365 service, such as SharePoint Online (spo), that they apply to. Before building your command, find the right folder corresponding to your command in the project structure.
 
 ### Create new files
 
@@ -27,13 +27,13 @@ In the **./src/m365/[service]/commands.ts** file, define a constant with your co
 
 ### Add the command manual page
 
-In the **./docs/docs/cmd/[service]** folder, create new file for your command's help page: **my-command.md**. Next, open the **./docs/mkdocs.yml** file and add the reference to the **my-command.md** file in the table of contents.
+In the **./docs/docs/cmd/[service]** folder, create a new file for your command's help page: **my-command.mdx**. Next, open the **./docs/src/config/sidebars.js** file and add the reference to the **my-command.mdx** file in the table of contents.
 
 > The table of contents is organized alphabetically so that users can quickly find the command they are looking for.
 
 ## Implement command
 
-Each command in the CLI for Microsoft 365 is defined as a class extending the [Command](../tree/master/src/Command.ts) base class. At minimum a command must define `name`, `description` and `commandAction`:
+Each command in the CLI for Microsoft 365 is defined as a class extending the [Command](../tree/master/src/Command.ts) base class. At minimum, a command must define `name`, `description`, and `commandAction`:
 
 ```ts
 import config from '../../../config';
@@ -62,7 +62,7 @@ Depending on your command and the service for which you're building the command,
 
 ### Tracking command usage
 
-The CLI for Microsoft 365 tracks usage of the different commands using Azure Application Insights. By default, for each command the CLI tracks its name and whether it's been executed in debug/verbose mode or not. If your command has additional properties that should be included in the telemetry, you can define them by implementing the **#initTelemetry** method and adding your properties to the **this.telemetryProperties** object:
+The CLI for Microsoft 365 tracks the usage of the different commands using Azure Application Insights. By default, for each command the CLI tracks its name and whether it's been executed in debug/verbose mode or not. If your command has additional properties that should be included in the telemetry, you can define them by implementing the **#initTelemetry** method and adding your properties to the **this.telemetryProperties** object:
 
 ```ts
 class SpoMyCommand extends Command {
@@ -122,11 +122,11 @@ On runtime, CLI for Microsoft 365 iterates through all JavaScript files in the *
 
 ### Additional command capabilities
 
-When building CLI for Microsoft 365 commands, you can use additional features such as optional and required arguments, autocomplete or validation. 
+When building CLI for Microsoft 365 commands, you can use additional features such as optional and required arguments, autocomplete, or validation. 
 
 ## Implement unit tests
 
-Each command must by accompanied by a set of unit tests. We aim for 100% code and branch coverage in every command file.
+Each command must be accompanied by a set of unit tests. We aim for 100% code and branch coverage in every command file.
 
 > To see the current code coverage, run `npm test`. Once testing completes, open the **./coverage/lcov-report/index.html** file in the web browser and browser through the different project files.
 
