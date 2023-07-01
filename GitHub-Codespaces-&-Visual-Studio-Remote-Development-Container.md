@@ -6,8 +6,8 @@ Our development environments contain the following dependencies
 
 - Ubuntu 20.04 inc. sudo, zsh, jq, curl, git & wget
 - PowerShell (7.1.0)
-- node (v16.14.0) & npm (8.3.1)
-- Python3 (3.8) & pip3 (20.0.2)
+- node (v18.16.1) & npm (9.1.2)
+- Python3 (3.10) & pip3 (22.3.1)
 - oh-my-zsh (zsh-in-docker)
 - zsh-autosuggestions
 - zsh-completions
