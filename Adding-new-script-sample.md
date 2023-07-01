@@ -13,16 +13,16 @@ my-new-sample/
 ├─ assets/
 │  ├─ preview.png
 │  ├─ sample.json
-├─ index.md
+├─ index.mdx
 ```
 
 - assets/sample.json - this file has additional metadata about the sample that is needed in order to properly synchronize the sample to the Microsoft Sample Solution Gallery. More details about the contents of this file may be found in the next chapter
 - assets/preview.png - this image will be shown as the sample preview in the Microsoft Sample Solution Gallery. This could present the result of the script sample (ex. if your script adds list items to a SharePoint list the preview image could show a screen of the populated list). 
-- index.md - this is the main file that contains the sample title, description, author, tags, and the script (or scripts if the sample was developed in multiple technologies/languages) 
+- index.mdx - this is the main file that contains the sample title, description, author, tags, and the script (or scripts if the sample was developed in multiple technologies/languages) 
 
 ## Sample.json (sample metadata)
 
-This file is needed in order to properly display the sample on the Microsoft Sample Solution Gallery. Please use the below template with information how to fill in the file. All places marked with `<>` should be populated accordingly.
+This file is needed in order to properly display the sample on the Microsoft Sample Solution Gallery. Please use the below template with information on how to fill in the file. All places marked with `<>` should be populated accordingly.
 
 ```
 [
@@ -35,14 +35,14 @@ This file is needed in order to properly display the sample on the Microsoft Sam
     "updateDateTime": "<Date of the last update of the sample file>",
     "shortDescription": "<Short one liner description of the sample main goal or functionality>",
     "longDescription": [
-      "<Long and detail description of the sample. Should be similar to the one used in the index.md file>"
+      "<Long and detail description of the sample. Should be similar to the one used in the index.mdx file>"
     ],
     "products": [
       "<Name of the Microsoft 365 product this sample interacts with ex. SharePoint>"
     ],
     "categories": [],
     "tags": [
-      "<Collection of tags related to the sample. Should be the same list as in defined in the index.md file. ex. provisioning, libraries>"
+      "<Collection of tags related to the sample. Should be the same list as in defined in the index.mdx file. ex. provisioning, libraries>"
     ],
     "metadata": [
       {
