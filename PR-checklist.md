@@ -29,3 +29,4 @@
 - has only one commit (if not squash)
 - uses single quotes `' '` for strings
 - uses `async/await` instead of `promise/then`
+- when working on `spo` commands, use `GetFileByServerRelativePath` and `GetFolderByServerRelativePath` API endpoint instead of `GetFileByServerRelativeUrl` and `GetFolderByServerRelativeUrl`.
