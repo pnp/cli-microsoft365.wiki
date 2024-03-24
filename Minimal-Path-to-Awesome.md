@@ -2,7 +2,7 @@ The shortest way to prepare your local copy of the project for development and t
 
 ## Install prerequisites
 
-Before you start contributing to this project, you will need **Node.js@18** and **npm@9** installed.
+Before you start contributing to this project, you will need **Node.js@20** and **npm@10** installed.
 
 ## Get the local version of the CLI
 
